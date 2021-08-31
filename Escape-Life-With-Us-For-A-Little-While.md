@@ -16,10 +16,12 @@ The resort is well suited for family vacations as well as official trips. You ca
 
 _**For Budget Enquiry Contact Us:** [022-43332000](tel:022-43332000), [+91 7875840400](tel:+91 7875840400), [+91 7875630300](tel:+91 7875630300)_
 
-_**You can also contact us through Mail: **_
+_**You can also contact us through Mail:**_
 
 _[sales@dukesretreat.com](mailto:sales@dukesretreat.com)_
+
 _[reservations@dukesretreat.com](mailto:reservations@dukesretreat.com)_
+
 _[hotel@dukesretreat.com](mailto:hotel@dukesretreat.com)_
 
 _**You can directly meet us at** Sadhana Rayon House, D.N.Road, Mumbai - 400 001. Tel: 022-43332000 | Fax: 022-22620219_
